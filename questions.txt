@@ -1,0 +1,12 @@
+Which keyword defines a function in Python?|def
+Which built-in function returns the number of items in a list?|len
+What is the data type of the value True?|bool
+Which keyword starts a loop that runs while a condition is true?|while
+Which list method adds one item to the end of a list?|append
+Which symbol starts a single-line comment in Python?|#
+Which built-in function reads text typed by the user?|input
+What is the result of 7 // 2?|3
+Which keyword catches an exception raised inside a try block?|except
+Which string method removes spaces from both ends of a string?|strip
+Which keyword sends a value back from a function?|return
+Which module provides the shuffle function?|random
