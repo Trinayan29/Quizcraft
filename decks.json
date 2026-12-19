@@ -1,0 +1,44 @@
+{
+  "decks": [
+    {
+      "name": "Python Basics",
+      "questions": [
+        {"text": "Which keyword defines a function in Python?", "answer": "def"},
+        {"text": "Which built-in function returns the number of items in a list?", "answer": "len"},
+        {"text": "What is the data type of the value True?", "answer": "bool",
+         "choices": ["int", "str", "bool", "float"]},
+        {"text": "Which keyword starts a loop that runs while a condition is true?", "answer": "while"},
+        {"text": "Which list method adds one item to the end of a list?", "answer": "append"},
+        {"text": "Which symbol starts a single-line comment in Python?", "answer": "#"},
+        {"text": "Which built-in function reads text typed by the user?", "answer": "input"},
+        {"text": "What is the result of 7 // 2?", "answer": "3",
+         "choices": ["2", "3", "3.5", "4"]},
+        {"text": "Which keyword catches an exception raised inside a try block?", "answer": "except"},
+        {"text": "Which string method removes spaces from both ends of a string?", "answer": "strip"},
+        {"text": "Which keyword sends a value back from a function?", "answer": "return"},
+        {"text": "Which module provides the shuffle function?", "answer": "random",
+         "choices": ["math", "random", "string", "os"]}
+      ]
+    },
+    {
+      "name": "DSA Basics",
+      "questions": [
+        {"text": "Which data structure works on the Last In, First Out (LIFO) principle?", "answer": "Stack",
+         "choices": ["Queue", "Stack", "Array", "Tree"]},
+        {"text": "Which data structure works on the First In, First Out (FIFO) principle?", "answer": "queue"},
+        {"text": "What is the time complexity of binary search on a sorted array?", "answer": "O(log n)",
+         "choices": ["O(1)", "O(n)", "O(log n)", "O(n^2)"]},
+        {"text": "What is the time complexity of reading an array element by its index?", "answer": "O(1)"},
+        {"text": "Which search algorithm checks each element one by one?", "answer": "linear search"},
+        {"text": "Which data structure stores data as key-value pairs for fast lookup?", "answer": "Hash table",
+         "choices": ["Stack", "Linked list", "Hash table", "Queue"]},
+        {"text": "In a binary tree, how many children can a node have at most?", "answer": "2"},
+        {"text": "Which sorting algorithm repeatedly swaps adjacent elements that are in the wrong order?", "answer": "Bubble sort",
+         "choices": ["Bubble sort", "Merge sort", "Quick sort", "Heap sort"]},
+        {"text": "Which data structure is made of nodes that each point to the next node?", "answer": "linked list"},
+        {"text": "Which traversal visits the neighbours of a node level by level in a graph?", "answer": "BFS",
+         "choices": ["DFS", "BFS", "Inorder", "Preorder"]}
+      ]
+    }
+  ]
+}
