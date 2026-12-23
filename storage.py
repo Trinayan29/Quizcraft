@@ -76,3 +76,17 @@ def get_last_wrong(player, deck_name, path=PROGRESS_FILE):
         if result["deck"] == deck_name:
             return result.get("wrong", [])
     return []
+
+
+
+def add_deck(deck, path=DECKS_FILE):
+    """Append a deck to decks.json so it can be played offline."""
+    with open(path, encoding="utf-8") as file:
+        data = json.load(file)
+    questions = [
+        {"text": q.text, "answer": q.answer, "choices": q.choices}
+        for q in deck.questions
+    ]
+    data["decks"].append({"name": deck.name, "questions": questions})
+    with open(path, "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=2, ensure_ascii=False)
